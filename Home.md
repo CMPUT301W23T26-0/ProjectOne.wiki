@@ -3,12 +3,12 @@
 ## Team Members:
 | CCID | Names |
 | --- | --- |
-| azahin1 | |
-| jsaggu | |
-| jvonmika | |
-| rogador | |
-| sacro | |
-| yuridirk | |
+| azahin1 | Abrar Zahin |
+| jsaggu | Jaskirat Saggu |
+| jvonmika | Jvon Mikael Chavez |
+| rogador | Carl Rogador |
+| sacro | Daniel Sacro |
+| yuridirk | Yuri Sanchez |
 
 ## Project Part 2 Deliverables
 * [Project Backlog](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767422)
