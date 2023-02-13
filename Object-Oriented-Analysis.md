@@ -3,12 +3,12 @@
 | Player | |
 | --- | --- |
 | Responsibilities | Collaborators |
-|- Scans and keeps QR Codes <br /> - Has a Profile <br /> - Can access/see the Map | QR Code <br /> Profile <br /> Map |
+|- Scans QR Codes <br /> - Has a Profile <br /> - Can access/see the Map | QR Code <br /> Profile <br /> Map |
 
 | Profile | |
 | --- | --- |
 | Responsibilities | Collaborators |
-| - Displays player data | Player |
+| - Displays player data <br /> - Stores/displays player's QR Codes| Player |
 
 | Map | |
 | --- | --- |
