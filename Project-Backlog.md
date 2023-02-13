@@ -31,7 +31,7 @@
 | Player | |
 | --- | --- |
 | Responsibilities | Collaborators |
-|- Has QR Codes <br /> - Has a Profile <br /> - Sees the Map | QR Code <br /> Profile <br /> Map |
+|- Scans and keeps QR Codes <br /> - Has a Profile <br /> - Sees the Map | QR Code <br /> Profile <br /> Map |
 
 | Profile | |
 | --- | --- |
