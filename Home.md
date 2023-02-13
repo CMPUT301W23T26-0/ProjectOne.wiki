@@ -11,7 +11,7 @@
 | yuridirk | Yuri Sanchez |
 
 ## Project Part 2 Deliverables
-* [Project Backlog](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767422)
+* [Project Backlog](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
 * [User Interface Mockups and Storyboard Sequence](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767422)
 * [Object-Oriented Analysis](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767422)
 * [Tool Use](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767422)
