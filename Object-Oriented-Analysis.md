@@ -8,7 +8,7 @@
 | Profile | |
 | --- | --- |
 | Responsibilities | Collaborators |
-| - Displays Player's data <br /> - Stores/displays Player's QR Codes| Player |
+| - Stores/displays Player's data <br /> - Stores/displays Player's QR Codes| Player |
 
 | Map | |
 | --- | --- |
