@@ -25,3 +25,36 @@
 | US 08.01.01 | As a player, I don't want the actual code recoded. E.g., so I can scan and score my a vaccine passport. | 1 | Low | Medium | |
 | US 08.02.01 | As a player, I want to be able to decline recording geolocation for privacy reasons. | 1 | Low | Medium | |
 | US 09.01.01 | As an owner, I don't want to score big images online. | 2 | Low | Medium | |
+
+
+## CRC Evaluation
+| Player | |
+| --- | --- |
+| Responsibilities | Collaborators |
+|- Has QR Codes <br /> - Has a Profile <br /> - Sees the Map | QR Code <br /> Profile <br /> Map |
+
+| Profile | |
+| --- | --- |
+| Responsibilities | Collaborators |
+| - Displays player data | Player |
+
+| Map | |
+| --- | --- |
+| Responsibilities | Collaborators |
+| - Stores and displays geolocations of QR codes <br /> - Displays geolocation of player | Player <br /> QR Code |
+
+| QR Code | |
+| --- | --- |
+| Responsibilities | Collaborators |
+| - Is had by players <br /> - May or may not have an associated geolocation or photo <br /> - Has comments <br /> - Has a score | Player <br /> Map |
+
+| Leaderboard | |
+| --- | --- |
+| Responsibilities | Collaborators |
+| - Displays user rankings | Profile |
+
+
+
+
+
+
