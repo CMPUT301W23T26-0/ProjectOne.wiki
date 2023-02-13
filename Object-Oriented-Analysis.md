@@ -13,7 +13,7 @@
 | Map | |
 | --- | --- |
 | Responsibilities | Collaborators |
-| - Stores and displays geolocations of QR Codes <br /> - Displays geolocation of Player | Player <br /> QR Code |
+| - Stores and displays geolocations of QR Codes <br /> - Displays geolocation of the Player | Player <br /> QR Code |
 
 | QR Code | |
 | --- | --- |
