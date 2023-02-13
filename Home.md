@@ -14,6 +14,6 @@
 * [Project Backlog](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
 * [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/User-Interface-Mockups-and-Storyboard-Sequence)
 * [Object Oriented Analysis](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Object-Oriented-Analysis)
-* [Tool Use](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
+* [Tool Use](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
 
 # ...
