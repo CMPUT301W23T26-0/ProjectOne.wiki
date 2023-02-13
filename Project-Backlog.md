@@ -31,7 +31,7 @@
 | Player | |
 | --- | --- |
 | Responsibilities | Collaborators |
-|- Scans and keeps QR Codes <br /> - Has a Profile <br /> - Sees the Map | QR Code <br /> Profile <br /> Map |
+|- Scans and keeps QR Codes <br /> - Has a Profile <br /> - Can access/see the Map | QR Code <br /> Profile <br /> Map |
 
 | Profile | |
 | --- | --- |
@@ -46,7 +46,7 @@
 | QR Code | |
 | --- | --- |
 | Responsibilities | Collaborators |
-| - Is had by players <br /> - May or may not have an associated geolocation or photo <br /> - Has comments <br /> - Has a score | Player <br /> Map |
+| - Can be scanned and owned by players <br /> - May or may not have an associated geolocation or photo <br /> - Has comments <br /> - Has a score | Player <br /> Map |
 
 | Leaderboard | |
 | --- | --- |
