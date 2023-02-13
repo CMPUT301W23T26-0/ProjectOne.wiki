@@ -25,3 +25,20 @@
 | US 08.01.01 | As a player, I don't want the actual code recoded. E.g., so I can scan and score my a vaccine passport. | 1 | Low | Medium | Yes | |
 | US 08.02.01 | As a player, I want to be able to decline recording geolocation for privacy reasons. | 1 | Low | Medium | Yes | |
 | US 09.01.01 | As an owner, I don't want to score big images online. | 2 | Low | Medium | Yes | |
+
+## Story Point Denotation
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+3 hours | 1 points
+-- | --
+6 hours | 2 points
+9 hours | 3 points
+12 hours | 4 points
+15 hours | 5 points
+18 hours | 6 points
+
+<!--EndFragment-->
+</body>
+</html>
