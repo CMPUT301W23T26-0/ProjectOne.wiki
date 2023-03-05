@@ -3,7 +3,7 @@
 | Reference # | Requirement | Story Points | RISK | Priority | Release by Half-way Point? | Completed? |
 | --- | --- | --- | --- | --- | --- | --- |
 | US 01.01.01 | As a player, I want to add new QR codes to my account. | 1 | Low | High | Yes | |
-| US 01.02.01 | As a player, I want to see what QR codes I Have added to my account. | 2 | Low | Medium | Yes | |
+| US 01.02.01 | As a player, I want to see what QR codes I have added to my account. | 2 | Low | Medium | Yes | |
 | US 01.03.01 | As a player, I want to remove QR codes from my account. | 1 | Low | Medium | Yes | |
 | US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes. | 2 | Low | Low | Yes | |
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned. | 1 | Low | Low | Yes | |
@@ -19,7 +19,7 @@
 | US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me. | 4 | Medium | High | Yes | |
 | US 05.01.01 | As a player, I want to search for other players by username. | 1 | Low | Low | No | |
 | US 05.02.01 | As a player, I want to search for nearby QR codes by using geolocation. | 3 | Medium | Medium | No | |
-| US 06.01.01 | As a player, I want to see a map of geolocations nearby QR codes. | 5 | High | Medium | No | |
+| US 06.01.01 | As a player, I want to see a map of geolocations nearby QR codes. | 5 | High | Medium | Yes | |
 | US 07.01.01 | As a player, I want to see game-wide high scores of all players. | 1 | Low | Low | No | |
 | US 07.02.01 | As a player, I want an estimate of my ranking for the highest scoring unique QR code. | 3 | Medium | Low | No | |
 | US 08.01.01 | As a player, I don't want the actual code recoded. E.g., so I can scan and score my a vaccine passport. | 1 | Low | Medium | Yes | |
