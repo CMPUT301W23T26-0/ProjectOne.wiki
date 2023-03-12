@@ -22,7 +22,7 @@
 * [Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
 * [Product Backlog](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
 * [Half-way Point UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
-* [Tool Use](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
+* [Tool Use](https://github.com/CMPUT301W23T26-0/ProjectOne/commits/main)
 
 
 # ...
