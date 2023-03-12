@@ -19,7 +19,7 @@
 ## Project Part 3 Deliverables
 * [Code Base of Prototype](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
 * [Test Cases](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
-* [Object-Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
+* [Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
 * [Product Backlog](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
 * [Updated User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
 * [Tool Use](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki)
