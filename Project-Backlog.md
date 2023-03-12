@@ -19,7 +19,7 @@
 | US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me. | 4 | Medium | High | Yes | |
 | US 05.01.01 | As a player, I want to search for other players by username. | 1 | Low | Low | No | |
 | US 05.02.01 | As a player, I want to search for nearby QR codes by using geolocation. | 3 | Medium | Medium | No | |
-| US 06.01.01 | As a player, I want to see a map of geolocations nearby QR codes. | 5 | High | Medium | Yes | |
+| US 06.01.01 | As a player, I want to see a map of geolocations nearby QR codes. | 5 | High | Medium | No | |
 | US 07.01.01 | As a player, I want to see game-wide high scores of all players. | 1 | Low | Low | No | |
 | US 07.02.01 | As a player, I want an estimate of my ranking for the highest scoring unique QR code. | 3 | Medium | Low | No | |
 | US 08.01.01 | As a player, I don't want the actual code recoded. E.g., so I can scan and score my a vaccine passport. | 1 | Low | Medium | Yes | |
