@@ -24,7 +24,7 @@
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
 * [Updated UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Half-way-Point-UI-Mockups-&-Storyboard-Sequence)
-* [Meeting minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
+* [Meeting Minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
 * [Tool Use (Git)](https://github.com/CMPUT301W23T26-0/ProjectOne/commits/main)
 
 
