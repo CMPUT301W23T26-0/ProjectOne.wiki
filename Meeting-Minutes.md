@@ -1,7 +1,7 @@
 ## Feb. 9, 2023
 * Major points from meeting
   * Initial UI mockups and storyboards should not be very professional (keep it simple and straightforward)
-  * Stay committed to assigned tasks, try not to exchange tasks
+  * Stay committed to assigned tasks; try not to exchange tasks
   * Use Firestore as our database
   * If there are questions on technical requirements, bring it up with the TA
   * If there are questions on super specific details, bring it up with the professor (use forums)
