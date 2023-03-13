@@ -11,7 +11,7 @@
 | yuridirk | Yuri Sanchez |
 
 ## Project Part 2 Deliverables
-* [Project Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
+* [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Initial UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Initial-UI-Mockups-and-Storyboard-Sequence)
 * [Object Oriented Analysis](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Object-Oriented-Analysis)
 * [Tool Use (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
@@ -21,7 +21,7 @@
 * [Test Cases (Unit Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/test/java/com/example/qradventure)
 * [Test Cases (Intent Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/androidTest/java/com/example/qradventure)
 * [Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Object-Oriented-Design)
-* [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Project-Backlog)
+* [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
 * [Updated UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Half-way-Point-UI-Mockups-&-Storyboard-Sequence)
 * [Meeting Minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
