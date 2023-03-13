@@ -12,6 +12,7 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
+* [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
 * [Initial UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Initial-UI-Mockups-and-Storyboard-Sequence)
 * [Object Oriented Analysis](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Object-Oriented-Analysis)
 * [Tool Use (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
