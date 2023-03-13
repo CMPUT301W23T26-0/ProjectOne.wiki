@@ -35,7 +35,7 @@
     * After that, there should be a master branch used for final deployment of features
 * Task delegation (with respect to requirements, issues, and user stories):
   * 2 people working on map-related tasks (map UI & integration, geolocation, etc.) -> Carl & Jaskirat
-  * 3 people working on QR codes and profile related tasks (database stuff, code hashing/scoring, profile UI, etc.) -> Jvon, Abrar, & Yuri
+  * 3 people working on QR codes and profile-related tasks (database stuff, code hashing/scoring, profile UI, etc.) -> Jvon, Abrar, & Yuri
   * 1 person working on camera/scanner tasks (camera/scanner UI & integration, etc.) -> Daniel
 
 
