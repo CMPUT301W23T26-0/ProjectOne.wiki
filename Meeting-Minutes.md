@@ -44,6 +44,6 @@
 * Double check if we can follow through with our half-way point project requirements
 
 ## Mar. 10, 2023
-* TA mentioned we could potentially use a Singleton Data class as a centralized sink of data instead of the user class that we previously implemented
+* TA mentioned we could potentially use a Singleton data class as a centralized sink of data instead of the user class that we previously implemented
 * We need to send a short video to the TA that demos what we have completed thus far (for feedback)
   * People who worked on a specific section should speak about that section in the video
