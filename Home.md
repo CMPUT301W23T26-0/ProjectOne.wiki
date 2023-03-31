@@ -21,7 +21,7 @@
 * [Code Base of Prototype](https://github.com/CMPUT301W23T26-0/ProjectOne)
 * [Test Cases (Unit Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/test/java/com/example/qradventure)
 * [Test Cases (Intent Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/androidTest/java/com/example/qradventure)
-* [Half-way Point Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Object-Oriented-Design)
+* [Half-way Point Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Halfway-Point-Object-Oriented-Design)
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
 * [Half-way Point UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Half-way-Point-UI-Mockups-&-Storyboard-Sequence)
