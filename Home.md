@@ -37,7 +37,7 @@
 * [Final Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Final-Object-Oriented-Design)
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
-* Final UI Mockups and Storyboard Sequence
+* [Final UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Final-UI-Mockups-&-Storyboard-Sequence)
 * [Meeting Minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
 * [Tool Use (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
 * [Tool Use (Git)](https://github.com/CMPUT301W23T26-0/ProjectOne/commits/main)
