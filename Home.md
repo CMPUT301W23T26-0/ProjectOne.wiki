@@ -24,7 +24,7 @@
 * [Halfway Point Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Halfway-Point-Object-Oriented-Design)
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
-* [Halfway Point UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Half-way-Point-UI-Mockups-&-Storyboard-Sequence)
+* [Halfway Point UI Mockups and Storyboard Sequence](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Halfway-Point-UI-Mockups-&-Storyboard-Sequence)
 * [Meeting Minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
 * [Tool Use (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
 * [Tool Use (Git)](https://github.com/CMPUT301W23T26-0/ProjectOne/commits/main)
