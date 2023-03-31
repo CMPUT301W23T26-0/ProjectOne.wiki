@@ -34,7 +34,7 @@
 * [Code Base of Prototype](https://github.com/CMPUT301W23T26-0/ProjectOne)
 * [Test Cases (Unit Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/test/java/com/example/qradventure)
 * [Test Cases (Intent Testing)](https://github.com/CMPUT301W23T26-0/ProjectOne/tree/main/android_files/app/src/androidTest/java/com/example/qradventure)
-* Final Object Oriented Design
+* [Final Object Oriented Design](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Final-Object-Oriented-Design)
 * [Product Backlog (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Product-Backlog)
 * [Product Backlog (Project)](https://github.com/orgs/CMPUT301W23T26-0/projects/6)
 * Final UI Mockups and Storyboard Sequence
