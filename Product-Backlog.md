@@ -1,6 +1,6 @@
 ## Product Requirements
 
-| Reference # | Requirement | Story Points | RISK | Priority | Release by Half-way Point? | Completed? |
+| Reference # | Requirement | Story Points | RISK | Priority | Release by Halfway Point? | Completed? |
 | --- | --- | --- | --- | --- | --- | --- |
 | US 01.01.01 | As a player, I want to add new QR codes to my account. | 1 | Low | High | Yes | X |
 | US 01.02.01 | As a player, I want to see what QR codes I have added to my account. | 2 | Low | Medium | Yes | X |
