@@ -58,7 +58,7 @@
 * We should let the TA know beforehand if we want to meet in person for anything
 
 ## Mar. 23, 2023
-* Presentation will be on the 5th or 6th during a lab session
+* Presentation will be on April 5th or 6th during a lab session
 * Demo itself will be 4 minutes, in person
   * We will be stopped if we go above time
 * Do everything and practice beforehand
