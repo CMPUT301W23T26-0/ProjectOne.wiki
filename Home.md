@@ -41,5 +41,3 @@
 * [Meeting Minutes](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/Meeting-Minutes)
 * [Tool Use (Wiki)](https://github.com/CMPUT301W23T26-0/ProjectOne/wiki/_history)
 * [Tool Use (Git)](https://github.com/CMPUT301W23T26-0/ProjectOne/commits/main)
-
-# ...
