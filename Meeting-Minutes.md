@@ -38,6 +38,9 @@
   * 3 people working on QR codes and profile-related tasks (database stuff, code hashing/scoring, profile UI, etc.) -> Jvon, Abrar, & Yuri
   * 1 person working on camera/scanner tasks (camera/scanner UI & integration, etc.) -> Daniel
 
+## Feb. 23, 2023
+N/A
+
 ## Mar. 2, 2023
 * For project part 3 deliverables, follow instructions closely
 * Double check if we can follow through with our half-way point project requirements
